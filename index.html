@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>B&M Garments — Services</title>
+  <style>
+    body {
+      background: #e8d8b4 url('parchment.jpg') center/cover no-repeat;
+      font-family: Georgia, serif;
+      margin: 0;
+      padding: 20px;
+      color: #3b2f2f;
+    }
+
+    .service-container {
+      max-width: 900px;
+      margin: auto;
+      background: rgba(255, 255, 255, 0.15);
+      padding: 25px;
+      border: 2px solid #5a4635;
+      border-radius: 8px;
+      backdrop-filter: blur(3px);
+      box-shadow: 0 0 12px rgba(0, 0, 0, 0.35);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 42px;
+      color: #4b3a2f;
+      margin-bottom: 20px;
+      letter-spacing: 2px;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .service-card {
+      background: rgba(255, 255, 255, 0.25);
+      border: 1px solid #6d5847;
+      padding: 18px;
+      border-radius: 6px;
+      transition: 0.3s ease;
+      cursor: pointer;
+    }
+
+    .service-card:hover {
+      background: rgba(255, 255, 255, 0.4);
+      transform: scale(1.03);
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      background: #4b3725;
+      color: #f2e6ce;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      border: 1px solid #3b2c20;
+      cursor: pointer;
+      transition: 0.2s ease-in-out;
+    }
+
+    .btn:hover {
+      background: #6b4e35;
+    }
+
+    /* MODAL */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      justify-content: center;
+      align-items: center;
+    }
+
+    .modal {
+      background: #f8f1df;
+      padding: 25px;
+      width: 400px;
+      border-radius: 8px;
+      border: 2px solid #584534;
+      box-shadow: 0 0 15px rgba(0,0,0,0.4);
+      text-align: center;
+    }
+
+    footer {
+      margin-top: 30px;
+      text-align: center;
+      font-size: 14px;
+      padding: 15px;
+      color: #4b3a2f;
+    }
+  </style>
+
+  <script>
+    function toggleModal() {
+      const overlay = document.getElementById("modalOverlay");
+      overlay.style.display = overlay.style.display === "flex" ? "none" : "flex";
+    }
+  </script>
+</head>
+
+<body>
+  <div class="service-container">
+    <h1>Our Stitching Services</h1>
+
+    <div class="service-grid">
+
+      <div class="service-card">
+        <h3>Industrial Stitching</h3>
+        <p>High-volume stitching for small and large-scale orders with quality control.</p>
+      </div>
+
+      <div class="service-card">
+        <h3>Custom Garments</h3>
+        <p>Design-to-stitch service for brands and boutiques with special requirements.</p>
+      </div>
+
+      <div class="service-card">
+        <h3>Bulk Production</h3>
+        <p>Fast and consistent bulk manufacturing with strict finishing standards.</p>
+      </div>
+
+    </div>
+
+    <br>
+    <button onclick="toggleModal()" class="btn">Request Service</button>
+  </div>
+
+  <!-- MODAL -->
+  <div id="modalOverlay" class="modal-overlay">
+    <div class="modal">
+      <h2>Request Form</h2>
+      <p>Please contact us with your order details.</p>
+      <br>
+      <button class="btn" onclick="toggleModal()">Close</button>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 B&M Garments — All Rights Reserved
+  </footer>
+</body>
+</html>
